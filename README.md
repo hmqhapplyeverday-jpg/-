@@ -1,4 +1,4 @@
-# 这是我的第一个独立项目，基于yolopose和transform，其中也设计了消融实验，希望可以对新手有所启发
+第一个独立项目，基于yolopose和transform，其中也设计了消融实验，希望可以对新手有所启发
 
 # 摔倒检测系统（Fall Detection）
 
